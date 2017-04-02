@@ -1,5 +1,5 @@
 
-<img src="ihttps://github.com/terrameta/plasma/tree/master/docs/uml-profile/images/media/image1.png" width="30" height="30" /> PlasmaSDOâ„¢ Platform
+<img src="ihttps://github.com/terrameta/plasma/tree/master/docs/uml-profile/images/media/image1.png" width="30" height="30" /> PlasmaSDO™ Platform
 
 **UML Profile**
 
@@ -179,17 +179,17 @@ Table of Contents</th>
 **Overview**
 ------------
 
-The Service Data Objects (SDO) 2.1 specification provides an extensible, lightweight runtime-available metadata API. It is through extensions to the SDO metadata API that the PlasmaSDOâ„¢ implementation provides more than just standard structural metadata elements, but numerous other context specific elements instructive at build-time as well as run-time to SDO Data Access Services and other consumers at various enterprise technology layers and various parts of a technology stack. The PlasmaSDOâ„¢ metadata extensions are described this UML profile which contains UML stereotypes, enumerations and other elements used to enrich UML models for use within the PlasmaSDOâ„¢ core as well as third party Data Access Service (DAS) providers.
+The Service Data Objects (SDO) 2.1 specification provides an extensible, lightweight runtime-available metadata API. It is through extensions to the SDO metadata API that the PlasmaSDO™ implementation provides more than just standard structural metadata elements, but numerous other context specific elements instructive at build-time as well as run-time to SDO Data Access Services and other consumers at various enterprise technology layers and various parts of a technology stack. The PlasmaSDO™ metadata extensions are described this UML profile which contains UML stereotypes, enumerations and other elements used to enrich UML models for use within the PlasmaSDO™ core as well as third party Data Access Service (DAS) providers.
 
-Particular design consideration has been focused on leaving each stereotype granular with only a few tightly related attributes/tags, rather than more monolithic stereotype groupings. This approach lets each stereotype convey far more meaning and maps well to metadata oriented extensions in various target languages, such as Javaâ„¢ annotations. This granular approach can however have the effect of making UML diagrams more cluttered depending on the presentation settings of the UML diagramming tool.
+Particular design consideration has been focused on leaving each stereotype granular with only a few tightly related attributes/tags, rather than more monolithic stereotype groupings. This approach lets each stereotype convey far more meaning and maps well to metadata oriented extensions in various target languages, such as Java™ annotations. This granular approach can however have the effect of making UML diagrams more cluttered depending on the presentation settings of the UML diagramming tool.
 
 **Package Plasma SDO Profile**
 ==============================
 
 **Description**
 
-The PlasmaSDOâ„¢ Platform UML profile contains stereotypes used to enrich UML models for use within the PlasmaSDOâ„¢ Service Data Objects 2.1 implementation and associated platform. Particular design consideration has been focused towards leaving each stereotype granular with only a few tightly related attributes/tags. This approach lets each stereotype convey far more meaning, but can have the effect of making UML diagrams more cluttered depending on the presentation settings of the UML diagramming tool.
-A single UML logical model enriched or annotated with this UML profile provides enough context specific information to support various technology-specific runtime environments and the generation of numerous context or platform-specific models as well as many other related source-code and other artifacts. The Service Data Objects 2.1 specification provides an extensible, lightweight runtime-available metadata API. It is through the SDO metadata API that the PlasmaSDOâ„¢ implementation provides more than just standard structural metadata elements, but for models annotated with this UML profile, provides numerous other context specific metadata elements instructive at build-time as well as run-time to various enterprise technology layers and various parts of the platform technology stack.
+The PlasmaSDO™ Platform UML profile contains stereotypes used to enrich UML models for use within the PlasmaSDO™ Service Data Objects 2.1 implementation and associated platform. Particular design consideration has been focused towards leaving each stereotype granular with only a few tightly related attributes/tags. This approach lets each stereotype convey far more meaning, but can have the effect of making UML diagrams more cluttered depending on the presentation settings of the UML diagramming tool.
+A single UML logical model enriched or annotated with this UML profile provides enough context specific information to support various technology-specific runtime environments and the generation of numerous context or platform-specific models as well as many other related source-code and other artifacts. The Service Data Objects 2.1 specification provides an extensible, lightweight runtime-available metadata API. It is through the SDO metadata API that the PlasmaSDO™ implementation provides more than just standard structural metadata elements, but for models annotated with this UML profile, provides numerous other context specific metadata elements instructive at build-time as well as run-time to various enterprise technology layers and various parts of the platform technology stack.
 
 > <img src="ihttps://github.com/terrameta/plasma/tree/master/docs/uml-profile/images/media/image2.jpeg" width="465" height="175" />
 
@@ -242,7 +242,7 @@ Table - SDOAlias Stereotype Detail
 
 Following are the attributes for stereotype, SDOAlias.
 
-Table â€“ SDOAlias Attribute Detail
+Table – SDOAlias Attribute Detail
 
 | Attribute Name   | Description                                                                                                                                                                                                                                | Type   | Cardinality | Visibility |
 |------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|-------------|------------|
@@ -254,7 +254,7 @@ Table â€“ SDOAlias Attribute Detail
 
 Following are the relations for class, SDOAlias.
 
-Table â€“ SDOAlias Relation Detail
+Table – SDOAlias Relation Detail
 
 | Relation Type | Related Elements |
 |---------------|------------------|
@@ -287,7 +287,7 @@ Table - SDOConcurrent Stereotype Detail
 
 Following are the attributes for stereotype, SDOConcurrent.
 
-Table â€“ SDOConcurrent Attribute Detail
+Table – SDOConcurrent Attribute Detail
 
 | Attribute Name | Description                                                                                                                 | Type                | Cardinality | Visibility |
 |----------------|-----------------------------------------------------------------------------------------------------------------------------|---------------------|-------------|------------|
@@ -298,7 +298,7 @@ Table â€“ SDOConcurrent Attribute Detail
 
 Following are the relations for class, SDOConcurrent.
 
-Table â€“ SDOConcurrent Relation Detail
+Table – SDOConcurrent Relation Detail
 
 | Relation Type | Related Elements  |
 |---------------|-------------------|
@@ -331,7 +331,7 @@ Table - SDODerivation Stereotype Detail
 
 Following are the attributes for stereotype, SDODerivation.
 
-Table â€“ SDODerivation Attribute Detail
+Table – SDODerivation Attribute Detail
 
 | Attribute Name | Description                                                                             | Type         | Cardinality | Visibility |
 |----------------|-----------------------------------------------------------------------------------------|--------------|-------------|------------|
@@ -341,7 +341,7 @@ Table â€“ SDODerivation Attribute Detail
 
 Following are the relations for class, SDODerivation.
 
-Table â€“ SDODerivation Relation Detail
+Table – SDODerivation Relation Detail
 
 | Relation Type | Related Elements  |
 |---------------|-------------------|
@@ -374,7 +374,7 @@ Table - SDODocumentation Stereotype Detail
 
 Following are the attributes for stereotype, SDODocumentation.
 
-Table â€“ SDODocumentation Attribute Detail
+Table – SDODocumentation Attribute Detail
 
 | Attribute Name | Description | Type              | Cardinality | Visibility |
 |----------------|-------------|-------------------|-------------|------------|
@@ -384,7 +384,7 @@ Table â€“ SDODocumentation Attribute Detail
 
 Following are the relations for class, SDODocumentation.
 
-Table â€“ SDODocumentation Relation Detail
+Table – SDODocumentation Relation Detail
 
 | Relation Type | Related Elements     |
 |---------------|----------------------|
@@ -397,7 +397,7 @@ Table â€“ SDODocumentation Relation Detail
 
 **Description**
 
-This stereotype tags or annotates a UML enumeration for use within the PlasmaSDOâ„¢ implementation
+This stereotype tags or annotates a UML enumeration for use within the PlasmaSDO™ implementation
 
 > <img src="ihttps://github.com/terrameta/plasma/tree/master/docs/uml-profile/images/media/image11.jpeg" width="209" height="83" />
 
@@ -417,7 +417,7 @@ Table - SDOEnumeration Stereotype Detail
 
 Following are the attributes for stereotype, SDOEnumeration.
 
-Table â€“ SDOEnumeration Attribute Detail
+Table – SDOEnumeration Attribute Detail
 
 |                |             |      |             |            |
 |----------------|-------------|------|-------------|------------|
@@ -427,7 +427,7 @@ Table â€“ SDOEnumeration Attribute Detail
 
 Following are the relations for class, SDOEnumeration.
 
-Table â€“ SDOEnumeration Relation Detail
+Table – SDOEnumeration Relation Detail
 
 | Relation Type | Related Elements   |
 |---------------|--------------------|
@@ -460,7 +460,7 @@ Table - SDOEnumerationConstraint Stereotype Detail
 
 Following are the attributes for stereotype, SDOEnumerationConstraint.
 
-Table â€“ SDOEnumerationConstraint Attribute Detail
+Table – SDOEnumerationConstraint Attribute Detail
 
 | Attribute Name | Description                                                                                                                                                    | Type        | Cardinality | Visibility |
 |----------------|----------------------------------------------------------------------------------------------------------------------------------------------------------------|-------------|-------------|------------|
@@ -470,7 +470,7 @@ Table â€“ SDOEnumerationConstraint Attribute Detail
 
 Following are the relations for class, SDOEnumerationConstraint.
 
-Table â€“ SDOEnumerationConstraint Relation Detail
+Table – SDOEnumerationConstraint Relation Detail
 
 | Relation Type | Related Elements             |
 |---------------|------------------------------|
@@ -503,7 +503,7 @@ Table - SDOKey Stereotype Detail
 
 Following are the attributes for stereotype, SDOKey.
 
-Table â€“ SDOKey Attribute Detail
+Table – SDOKey Attribute Detail
 
 | Attribute Name | Description               | Type    | Cardinality | Visibility |
 |----------------|---------------------------|---------|-------------|------------|
@@ -513,7 +513,7 @@ Table â€“ SDOKey Attribute Detail
 
 Following are the relations for class, SDOKey.
 
-Table â€“ SDOKey Relation Detail
+Table – SDOKey Relation Detail
 
 | Relation Type | Related Elements |
 |---------------|------------------|
@@ -546,7 +546,7 @@ Table - SDONamespace Stereotype Detail
 
 Following are the attributes for stereotype, SDONamespace.
 
-Table â€“ SDONamespace Attribute Detail
+Table – SDONamespace Attribute Detail
 
 | Attribute Name | Description                                                                                                                                                                                      | Type   | Cardinality | Visibility |
 |----------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------|-------------|------------|
@@ -556,7 +556,7 @@ Table â€“ SDONamespace Attribute Detail
 
 Following are the relations for class, SDONamespace.
 
-Table â€“ SDONamespace Relation Detail
+Table – SDONamespace Relation Detail
 
 | Relation Type | Related Elements |
 |---------------|------------------|
@@ -587,7 +587,7 @@ Table - SDOSemanticConstraint Stereotype Detail
 
 Following are the attributes for stereotype, SDOSemanticConstraint.
 
-Table â€“ SDOSemanticConstraint Attribute Detail
+Table – SDOSemanticConstraint Attribute Detail
 
 | Attribute Name    | Description | Type   | Cardinality | Visibility |
 |-------------------|-------------|--------|-------------|------------|
@@ -599,7 +599,7 @@ Table â€“ SDOSemanticConstraint Attribute Detail
 
 Following are the relations for class, SDOSemanticConstraint.
 
-Table â€“ SDOSemanticConstraint Relation Detail
+Table – SDOSemanticConstraint Relation Detail
 
 | Relation Type | Related Elements          |
 |---------------|---------------------------|
@@ -630,7 +630,7 @@ Table - SDOTemporal Stereotype Detail
 
 Following are the attributes for stereotype, SDOTemporal.
 
-Table â€“ SDOTemporal Attribute Detail
+Table – SDOTemporal Attribute Detail
 
 | Attribute Name | Description | Type          | Cardinality | Visibility |
 |----------------|-------------|---------------|-------------|------------|
@@ -641,7 +641,7 @@ Table â€“ SDOTemporal Attribute Detail
 
 Following are the relations for class, SDOTemporal.
 
-Table â€“ SDOTemporal Relation Detail
+Table – SDOTemporal Relation Detail
 
 | Relation Type | Related Elements |
 |---------------|------------------|
@@ -674,7 +674,7 @@ Table - SDOUniqueConstraint Stereotype Detail
 
 Following are the attributes for stereotype, SDOUniqueConstraint.
 
-Table â€“ SDOUniqueConstraint Attribute Detail
+Table – SDOUniqueConstraint Attribute Detail
 
 | Attribute Name | Description                                                                                      | Type   | Cardinality | Visibility |
 |----------------|--------------------------------------------------------------------------------------------------|--------|-------------|------------|
@@ -684,7 +684,7 @@ Table â€“ SDOUniqueConstraint Attribute Detail
 
 Following are the relations for class, SDOUniqueConstraint.
 
-Table â€“ SDOUniqueConstraint Relation Detail
+Table – SDOUniqueConstraint Relation Detail
 
 | Relation Type | Related Elements        |
 |---------------|-------------------------|
@@ -715,7 +715,7 @@ Table - SDOValueConstraint Stereotype Detail
 
 Following are the attributes for stereotype, SDOValueConstraint.
 
-Table â€“ SDOValueConstraint Attribute Detail
+Table – SDOValueConstraint Attribute Detail
 
 | Attribute Name     | Description                                                                                                                             | Type    | Cardinality | Visibility |
 |--------------------|-----------------------------------------------------------------------------------------------------------------------------------------|---------|-------------|------------|
@@ -731,7 +731,7 @@ Table â€“ SDOValueConstraint Attribute Detail
 
 Following are the relations for class, SDOValueConstraint.
 
-Table â€“ SDOValueConstraint Relation Detail
+Table – SDOValueConstraint Relation Detail
 
 | Relation Type | Related Elements       |
 |---------------|------------------------|
@@ -766,7 +766,7 @@ Table - SDOValueSetConstraint Stereotype Detail
 
 Following are the attributes for stereotype, SDOValueSetConstraint.
 
-Table â€“ SDOValueSetConstraint Attribute Detail
+Table – SDOValueSetConstraint Attribute Detail
 
 <table>
 <thead>
@@ -852,7 +852,7 @@ performing static references to a value set</td>
 
 Following are the relations for class, SDOValueSetConstraint.
 
-Table â€“ SDOValueSetConstraint Relation Detail
+Table – SDOValueSetConstraint Relation Detail
 
 | Relation Type | Related Elements          |
 |---------------|---------------------------|
@@ -879,7 +879,7 @@ Table - CodingStrength Detail
 
 Following are the literals for enumeration, CodingStrength.
 
-Table â€“ CodingStrength Literal Detail
+Table – CodingStrength Literal Detail
 
 | Literal Name | Description                                                                                                                                                                                                                              |
 |--------------|------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -905,7 +905,7 @@ Table - ConcurentDataFlavor Detail
 
 Following are the literals for enumeration, ConcurentDataFlavor.
 
-Table â€“ ConcurentDataFlavor Literal Detail
+Table – ConcurentDataFlavor Literal Detail
 
 | Literal Name | Description                                                                                                                            |
 |--------------|----------------------------------------------------------------------------------------------------------------------------------------|
@@ -932,7 +932,7 @@ Table - ConcurrencyType Detail
 
 Following are the literals for enumeration, ConcurrencyType.
 
-Table â€“ ConcurrencyType Literal Detail
+Table – ConcurrencyType Literal Detail
 
 | Literal Name    | Description                                                                                                                                                                                                                                                                                 |
 |-----------------|---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|
@@ -961,7 +961,7 @@ Table - DocumentationType Detail
 
 Following are the literals for enumeration, DocumentationType.
 
-Table â€“ DocumentationType Literal Detail
+Table – DocumentationType Literal Detail
 
 | Literal Name       | Description |
 |--------------------|-------------|
@@ -997,7 +997,7 @@ Table - KeyType Detail
 
 Following are the literals for enumeration, KeyType.
 
-Table â€“ KeyType Literal Detail
+Table – KeyType Literal Detail
 
 | Literal Name | Description                                                                                                   |
 |--------------|---------------------------------------------------------------------------------------------------------------|
@@ -1021,7 +1021,7 @@ Table - TemporalState Detail
 
 Following are the literals for enumeration, TemporalState.
 
-Table â€“ TemporalState Literal Detail
+Table – TemporalState Literal Detail
 
 | Literal Name | Description |
 |--------------|-------------|
@@ -1048,7 +1048,7 @@ Table - TemporalType Detail
 
 Following are the literals for enumeration, TemporalType.
 
-Table â€“ TemporalType Literal Detail
+Table – TemporalType Literal Detail
 
 | Literal Name    | Description                                                                                                        |
 |-----------------|--------------------------------------------------------------------------------------------------------------------|
