@@ -1,17 +1,3 @@
-![](images/media/image3.jpeg)
-**Plasma**
-==========
-
-TerraMeta Software, Inc.
-
-<span id="_Toc292440822" class="anchor"><span id="_Toc479017979" class="anchor"></span></span>
-**Architecture Overview**
-=========================
-
-Plasma and PlasmaQuery® are registered
-
-Trademarks of TerraMeta Software
-
 <table>
 <tbody>
 <tr class="odd">
