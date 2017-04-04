@@ -1,21 +1,16 @@
-![](images/media/image3.jpeg)**Plasma**
+![](images/media/image3.jpeg)
+**Plasma**
+==========
 
 TerraMeta Software, Inc.
 
-<span id="_Toc292440822" class="anchor"><span id="_Toc479017979" class="anchor"></span></span>Architecture Overview
+<span id="_Toc292440822" class="anchor"><span id="_Toc479017979" class="anchor"></span></span>
+**Architecture Overview**
+=========================
 
 Plasma and PlasmaQuery® are registered
 
 Trademarks of TerraMeta Software
-
-**Revision History**
-
-|              |                  |                                 |                    |
-|--------------|------------------|---------------------------------|--------------------|
-| **Revision** | **Date**         | **Description**                 | **Author**         |
-| 1.0          | January 05, 2012 | Plasma architecture description | Plasma Design Team |
-| 1.1          | April 12, 2015   | Plasma architecture description | Plasma Design Team |
-| 1.2          | January 3 2017   | Various additions               | Plasma Design Team |
 
 <table>
 <tbody>
